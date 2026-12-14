@@ -1,0 +1,47 @@
+# Local build outputs and installers
+**/bin/
+**/obj/
+dist/
+backups/
+*.exe
+*.zip
+*.log
+*.user
+*.suo
+__pycache__/
+.venv/
+
+# Personal state and credentials
+.env
+.env.*
+**/settings.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.pem
+*.pfx
+
+# Keep only project-authored tools, never SDKs or test profiles
+tools/*
+!tools/build.ps1
+!tools/check-artwork.py
+!tools/ui-test.ps1
+!tools/upgrade-test.ps1
+!tools/mock-model.py
+!tools/NuGet.Config
+
+# Keep review samples, ignore generated frame directories
+**/frames/
+**/render/
+screenshots/*
+!screenshots/sit-blink-fix/
+!screenshots/final/
+screenshots/sit-blink-fix/*
+!screenshots/sit-blink-fix/sit-blink-fixed.gif
+!screenshots/sit-blink-fix/bare-seated-eyes-0.png
+!screenshots/sit-blink-fix/bare-seated-eyes-2.png
+screenshots/final/*
+!screenshots/final/chat.png
+!screenshots/final/manual.png
+!screenshots/final/desktop-settings.png
